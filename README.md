@@ -8,7 +8,11 @@ Provider 时无法生成图片的问题（[sub2api#4438](https://github.com/Wei-
 | 形态 | 适合谁 | 位置 |
 |------|--------|------|
 | 命令行脚本 | 自己用、会开终端 | `codex-image-fix.sh` / `codex-image-fix.bat` |
-| Electron 桌面应用 | 分发给同事、要图形界面 | `app/` |
+| Electron 桌面应用 | 分发给同事、要图形界面 | `app/`（[下载安装包](https://github.com/Flowers-hurt/codex-image-fix/releases)） |
+
+| 检测到缺失 → 一键修复 | 修复完成 |
+|:---:|:---:|
+| ![待修复状态](docs/screenshot-before.png) | ![配置完整状态](docs/screenshot-after.png) |
 
 ## 问题背景
 
