@@ -1,0 +1,50 @@
+{
+  "name": "codex-image-fix",
+  "productName": "Codex 生图修复器",
+  "version": "1.0.0",
+  "description": "一键修复 Codex/ChatGPT 使用 sub2api 自定义 Provider 时无法生成图片的问题",
+  "main": "main.js",
+  "author": "CodexHelper",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "test": "node test/patcher.test.js",
+    "dist": "electron-builder",
+    "dist:mac": "electron-builder --mac",
+    "dist:win": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.codexhelper.imagefix",
+    "productName": "Codex 生图修复器",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "lib/**/*",
+      "renderer/**/*"
+    ],
+    "electronLanguages": ["zh_CN", "zh-CN", "zh_TW", "zh-TW", "en", "en-US", "en-GB"],
+    "mac": {
+      "category": "public.app-category.developer-tools",
+      "target": [
+        { "target": "dmg", "arch": ["arm64", "x64"] }
+      ]
+    },
+    "win": {
+      "target": [
+        { "target": "nsis", "arch": ["x64"] },
+        { "target": "portable", "arch": ["x64"] }
+      ]
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false
+    }
+  }
+}

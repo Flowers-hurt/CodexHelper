@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'" />
+  <title>Codex 生图修复器</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="titlebar">
+    <div class="brand">
+      <span class="brand-dot" id="brand-dot"></span>
+      <span class="brand-name">CODEX</span>
+      <span class="brand-sep">/</span>
+      <span class="brand-sub">生图修复器</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="pathrow">
+      <span class="pathrow-label">配置文件</span>
+      <code class="pathrow-path" id="config-path">检测中…</code>
+      <button class="pathrow-btn" id="reveal-btn" title="在文件管理器中显示">定位</button>
+    </section>
+
+    <section class="editor" id="editor" aria-label="配置状态">
+      <div class="editor-loading" id="editor-loading">
+        <span class="scanline"></span>正在读取配置…
+      </div>
+    </section>
+
+    <section class="procs" id="procs"></section>
+
+    <button class="fix-btn" id="fix-btn" disabled>一键修复</button>
+
+    <section class="log" id="log" aria-live="polite">
+      <div class="log-empty" id="log-empty">修复过程会显示在这里</div>
+    </section>
+
+    <footer class="footnote">
+      修复后请<b>新建会话</b>再测试生图 · sub2api 后台需选择 <b>API Key Mode</b>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

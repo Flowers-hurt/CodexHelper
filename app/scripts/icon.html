@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><style>
+  html, body { margin: 0; background: transparent; overflow: hidden; }
+</style></head>
+<body>
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1A2432"/>
+      <stop offset="1" stop-color="#0E141D"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFC26E"/>
+      <stop offset="1" stop-color="#F59E3B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 底砖（macOS 圆角方砖规范：824/1024） -->
+  <rect x="100" y="100" width="824" height="824" rx="186" fill="url(#tile)"/>
+  <rect x="100" y="100" width="824" height="824" rx="186" fill="none"
+        stroke="#2A3850" stroke-width="6"/>
+
+  <!-- 图片符号：琥珀描边相框 + 太阳 + 山 -->
+  <rect x="272" y="304" width="480" height="400" rx="48" fill="none"
+        stroke="url(#amber)" stroke-width="44"/>
+  <circle cx="428" cy="440" r="52" fill="url(#amber)"/>
+  <path d="M 318 660 L 470 512 L 566 604 L 640 536 L 706 660 Z"
+        fill="url(#amber)"/>
+
+  <!-- 修复完成角标 -->
+  <circle cx="716" cy="700" r="118" fill="#74D08C" stroke="#0E141D" stroke-width="30"/>
+  <path d="M 660 700 L 700 742 L 776 660" fill="none"
+        stroke="#0E141D" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</body>
+</html>
