@@ -1,4 +1,4 @@
-# CodexHelper — Codex 生图修复工具集
+# codex-image-fix — Codex 生图修复工具集
 
 修复 Codex / ChatGPT 使用 [sub2api](https://github.com/Wei-Shaw/sub2api) 自定义
 Provider 时无法生成图片的问题（[sub2api#4438](https://github.com/Wei-Shaw/sub2api/issues/4438)）。
